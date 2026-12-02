@@ -1,6 +1,6 @@
 {
  "universe": "sp1500",
- "generated": "2026-12-01 16:53:17",
+ "generated": "2026-12-02 16:52:59",
  "names": 1502,
  "no_cik": 6,
  "no_facts": 2,
@@ -9,7 +9,7 @@
  "core_covered": 1480,
  "coverage_pct": 98.5,
  "gate_pass": true,
- "elapsed_s": 91.1,
+ "elapsed_s": 92.0,
  "concepts": [
   {
    "concept": "assets",
