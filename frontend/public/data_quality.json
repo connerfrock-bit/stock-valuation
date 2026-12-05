@@ -1,6 +1,6 @@
 {
  "universe": "sp1500",
- "generated": "2026-12-03 16:50:35",
+ "generated": "2026-12-04 18:57:51",
  "names": 1502,
  "no_cik": 6,
  "no_facts": 2,
@@ -9,7 +9,7 @@
  "core_covered": 1480,
  "coverage_pct": 98.5,
  "gate_pass": true,
- "elapsed_s": 90.9,
+ "elapsed_s": 87.9,
  "concepts": [
   {
    "concept": "assets",
@@ -104,7 +104,7 @@
   },
   {
    "concept": "liabilities",
-   "have": 1183,
+   "have": 1184,
    "have_pct": 78.8,
    "fallback": 0,
    "fallback_pct": 0.0
