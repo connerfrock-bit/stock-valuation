@@ -1,6 +1,6 @@
 {
  "universe": "sp1500",
- "generated": "2026-12-15 09:32:52",
+ "generated": "2026-12-16 17:09:46",
  "names": 1502,
  "no_cik": 2,
  "no_facts": 2,
@@ -9,7 +9,7 @@
  "core_covered": 1484,
  "coverage_pct": 98.8,
  "gate_pass": true,
- "elapsed_s": 126.8,
+ "elapsed_s": 88.4,
  "concepts": [
   {
    "concept": "assets",
@@ -20,8 +20,8 @@
   },
   {
    "concept": "assets_current",
-   "have": 1179,
-   "have_pct": 78.5,
+   "have": 1178,
+   "have_pct": 78.4,
    "fallback": 0,
    "fallback_pct": 0.0
   },
@@ -29,8 +29,8 @@
    "concept": "capex",
    "have": 1409,
    "have_pct": 93.8,
-   "fallback": 341,
-   "fallback_pct": 24.2
+   "fallback": 342,
+   "fallback_pct": 24.3
   },
   {
    "concept": "cash",
@@ -50,15 +50,15 @@
    "concept": "dep_amort",
    "have": 1458,
    "have_pct": 97.1,
-   "fallback": 490,
-   "fallback_pct": 33.6
+   "fallback": 491,
+   "fallback_pct": 33.7
   },
   {
    "concept": "dividends",
-   "have": 1117,
-   "have_pct": 74.4,
+   "have": 1116,
+   "have_pct": 74.3,
    "fallback": 465,
-   "fallback_pct": 41.6
+   "fallback_pct": 41.7
   },
   {
    "concept": "ebit",
@@ -76,14 +76,14 @@
   },
   {
    "concept": "gain_sale",
-   "have": 194,
-   "have_pct": 12.9,
+   "have": 195,
+   "have_pct": 13.0,
    "fallback": 124,
-   "fallback_pct": 63.9
+   "fallback_pct": 63.6
   },
   {
    "concept": "gross_profit",
-   "have": 711,
+   "have": 710,
    "have_pct": 47.3,
    "fallback": 0,
    "fallback_pct": 0.0
@@ -97,8 +97,8 @@
   },
   {
    "concept": "liab_current",
-   "have": 1179,
-   "have_pct": 78.5,
+   "have": 1178,
+   "have_pct": 78.4,
    "fallback": 0,
    "fallback_pct": 0.0
   },
@@ -139,7 +139,7 @@
   },
   {
    "concept": "re_impair",
-   "have": 154,
+   "have": 155,
    "have_pct": 10.3,
    "fallback": 0,
    "fallback_pct": 0.0
