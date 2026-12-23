@@ -1,15 +1,15 @@
 {
  "universe": "sp1500",
- "generated": "2026-12-21 16:54:11",
+ "generated": "2026-12-23 04:10:59",
  "names": 1502,
- "no_cik": 2,
+ "no_cik": 1,
  "no_facts": 2,
- "ingestable": 1498,
+ "ingestable": 1499,
  "core_min": 15,
  "core_covered": 1483,
  "coverage_pct": 98.7,
  "gate_pass": true,
- "elapsed_s": 187.0,
+ "elapsed_s": 91.6,
  "concepts": [
   {
    "concept": "assets",
@@ -20,17 +20,17 @@
   },
   {
    "concept": "assets_current",
-   "have": 1177,
-   "have_pct": 78.4,
+   "have": 1179,
+   "have_pct": 78.5,
    "fallback": 0,
    "fallback_pct": 0.0
   },
   {
    "concept": "capex",
-   "have": 1408,
-   "have_pct": 93.7,
-   "fallback": 341,
-   "fallback_pct": 24.2
+   "have": 1409,
+   "have_pct": 93.8,
+   "fallback": 340,
+   "fallback_pct": 24.1
   },
   {
    "concept": "cash",
@@ -43,27 +43,27 @@
    "concept": "cfo",
    "have": 1487,
    "have_pct": 99.0,
-   "fallback": 32,
-   "fallback_pct": 2.2
+   "fallback": 31,
+   "fallback_pct": 2.1
   },
   {
    "concept": "dep_amort",
    "have": 1457,
    "have_pct": 97.0,
-   "fallback": 491,
-   "fallback_pct": 33.7
+   "fallback": 490,
+   "fallback_pct": 33.6
   },
   {
    "concept": "dividends",
-   "have": 1115,
-   "have_pct": 74.2,
-   "fallback": 465,
+   "have": 1112,
+   "have_pct": 74.0,
+   "fallback": 464,
    "fallback_pct": 41.7
   },
   {
    "concept": "ebit",
-   "have": 1454,
-   "have_pct": 96.8,
+   "have": 1456,
+   "have_pct": 96.9,
    "fallback": 295,
    "fallback_pct": 20.3
   },
@@ -71,34 +71,34 @@
    "concept": "equity",
    "have": 1488,
    "have_pct": 99.1,
-   "fallback": 82,
-   "fallback_pct": 5.5
+   "fallback": 83,
+   "fallback_pct": 5.6
   },
   {
    "concept": "gain_sale",
-   "have": 195,
-   "have_pct": 13.0,
-   "fallback": 124,
-   "fallback_pct": 63.6
+   "have": 193,
+   "have_pct": 12.8,
+   "fallback": 123,
+   "fallback_pct": 63.7
   },
   {
    "concept": "gross_profit",
-   "have": 709,
-   "have_pct": 47.2,
+   "have": 710,
+   "have_pct": 47.3,
    "fallback": 0,
    "fallback_pct": 0.0
   },
   {
    "concept": "interest_exp",
-   "have": 1337,
-   "have_pct": 89.0,
-   "fallback": 1131,
-   "fallback_pct": 84.6
+   "have": 1336,
+   "have_pct": 88.9,
+   "fallback": 1128,
+   "fallback_pct": 84.4
   },
   {
    "concept": "liab_current",
-   "have": 1177,
-   "have_pct": 78.4,
+   "have": 1179,
+   "have_pct": 78.5,
    "fallback": 0,
    "fallback_pct": 0.0
   },
@@ -111,78 +111,78 @@
   },
   {
    "concept": "long_debt",
-   "have": 1336,
+   "have": 1335,
    "have_pct": 88.9,
-   "fallback": 543,
-   "fallback_pct": 40.6
+   "fallback": 539,
+   "fallback_pct": 40.4
   },
   {
    "concept": "net_income",
    "have": 1488,
    "have_pct": 99.1,
-   "fallback": 86,
-   "fallback_pct": 5.8
+   "fallback": 85,
+   "fallback_pct": 5.7
   },
   {
    "concept": "op_leases",
    "have": 1449,
    "have_pct": 96.5,
-   "fallback": 44,
-   "fallback_pct": 3.0
+   "fallback": 45,
+   "fallback_pct": 3.1
   },
   {
    "concept": "pretax",
-   "have": 1439,
-   "have_pct": 95.8,
-   "fallback": 115,
-   "fallback_pct": 8.0
+   "have": 1440,
+   "have_pct": 95.9,
+   "fallback": 114,
+   "fallback_pct": 7.9
   },
   {
    "concept": "re_impair",
-   "have": 155,
-   "have_pct": 10.3,
+   "have": 152,
+   "have_pct": 10.1,
    "fallback": 0,
    "fallback_pct": 0.0
   },
   {
    "concept": "retained",
-   "have": 1453,
-   "have_pct": 96.7,
+   "have": 1454,
+   "have_pct": 96.8,
    "fallback": 0,
    "fallback_pct": 0.0
   },
   {
    "concept": "revenue",
-   "have": 1438,
-   "have_pct": 95.7,
-   "fallback": 485,
-   "fallback_pct": 33.7
+   "have": 1439,
+   "have_pct": 95.8,
+   "fallback": 486,
+   "fallback_pct": 33.8
   },
   {
    "concept": "sbc",
    "have": 1465,
    "have_pct": 97.5,
-   "fallback": 168,
-   "fallback_pct": 11.5
+   "fallback": 167,
+   "fallback_pct": 11.4
   },
   {
    "concept": "shares",
-   "have": 1492,
-   "have_pct": 99.3,
+   "have": 1493,
+   "have_pct": 99.4,
    "fallback": 0,
    "fallback_pct": 0.0
   },
   {
    "concept": "short_debt",
-   "have": 1120,
+   "have": 1121,
    "have_pct": 74.6,
    "fallback": 894,
    "fallback_pct": 79.8
   },
   {
    "concept": "tax_exp",
-   "have": 1469,
-   "have_pct": 97.8,
+   "have": 1470,
+   "have_pct": 97.9,
    "fallback": 0,
    "fallback_pct": 0.0
   }
