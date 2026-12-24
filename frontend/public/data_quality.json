@@ -1,6 +1,6 @@
 {
  "universe": "sp1500",
- "generated": "2026-12-23 16:58:21",
+ "generated": "2026-12-24 17:09:25",
  "names": 1502,
  "no_cik": 1,
  "no_facts": 2,
@@ -9,7 +9,7 @@
  "core_covered": 1483,
  "coverage_pct": 98.7,
  "gate_pass": true,
- "elapsed_s": 152.2,
+ "elapsed_s": 89.2,
  "concepts": [
   {
    "concept": "assets",
@@ -55,8 +55,8 @@
   },
   {
    "concept": "dividends",
-   "have": 1112,
-   "have_pct": 74.0,
+   "have": 1113,
+   "have_pct": 74.1,
    "fallback": 464,
    "fallback_pct": 41.7
   },
@@ -83,7 +83,7 @@
   },
   {
    "concept": "gross_profit",
-   "have": 710,
+   "have": 711,
    "have_pct": 47.3,
    "fallback": 0,
    "fallback_pct": 0.0
@@ -92,8 +92,8 @@
    "concept": "interest_exp",
    "have": 1336,
    "have_pct": 88.9,
-   "fallback": 1128,
-   "fallback_pct": 84.4
+   "fallback": 1129,
+   "fallback_pct": 84.5
   },
   {
    "concept": "liab_current",
@@ -176,8 +176,8 @@
    "concept": "short_debt",
    "have": 1121,
    "have_pct": 74.6,
-   "fallback": 894,
-   "fallback_pct": 79.8
+   "fallback": 893,
+   "fallback_pct": 79.7
   },
   {
    "concept": "tax_exp",
